@@ -104,14 +104,11 @@
 
 ## 🏆 Achievements
 
-- ✅ Built production-grade multi-AZ HA infrastructure from first principles
-- ✅ Configured self-healing infrastructure with ALB + ASG health checks
-- ✅ Implemented GitOps pipeline with security scanning and manual approval gates
-- ✅ Full observability stack: Prometheus, Grafana, Alertmanager, CloudWatch
-- ✅ Zero open inbound ports — SSM Session Manager across entire platform
-- ✅ Enrolled in TS Academy DevOps Bootcamp
-- ✅ AWS Solutions Architect Associate certification
-- 🎯 **Next:** Hashicorp Certified: Terraform Associate 
+- ✅ HashiCorp Certified Terraform Associate (004)
+- ✅ Completed TS Academy DevOps Engineering Programme
+- ✅ Built highly available AWS infrastructure using Terraform
+- ✅ Implemented Kubernetes CI/CD pipelines and observability systems
+- 📚 Currently preparing for the Certified Kubernetes Administrator (CKA) examination
 
 ---
 
